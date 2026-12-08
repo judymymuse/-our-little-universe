@@ -1,0 +1,60 @@
+ :root{--ink:#090812;--panel:#11101d;--purple:#9b70e8;--blue:#648de8;--lav:#e4d9ff;--muted:#aaa4bd;--white:#f8f5ff;--line:rgba(220,205,255,.16)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--white);font-family:"DM Sans",sans-serif;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 15% 15%,rgba(94,57,151,.18),transparent 36%),radial-gradient(ellipse at 85% 48%,rgba(43,82,155,.16),transparent 40%);z-index:-1}.grain{position:fixed;inset:0;pointer-events:none;opacity:.045;z-index:5;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.45'/%3E%3C/svg%3E")}
+.topbar{height:76px;padding:0 6vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:absolute;top:0;left:0;width:100%;z-index:10}.wordmark{color:var(--white);text-decoration:none;text-transform:uppercase;letter-spacing:.16em;font-size:11px}.wordmark span{color:#bca0f4}.wordmark i{color:var(--blue);font-style:normal;margin-left:8px}.music-toggle{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:30px;color:var(--lav);padding:10px 15px;font:inherit;font-size:11px;letter-spacing:.04em;cursor:pointer}.music-icon{font-size:15px;margin-right:8px}.section{padding:125px 8vw;position:relative}.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;overflow:hidden;padding-top:150px}.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:10px;color:#a995d4;margin:0 0 25px}.hero-title,.section-title,.final-name{font-family:"Playfair Display",serif;font-weight:500;letter-spacing:-.045em}.hero-title{font-size:clamp(58px,10vw,130px);line-height:1.02;margin:0;position:relative;z-index:2}.hero-title em,.section-title em,.final-name em{font-weight:500;color:#b99aef}.hero-copy{max-width:430px;color:var(--muted);font-size:15px;line-height:1.9;margin:27px auto 32px}.enter-link{color:var(--lav);text-decoration:none;font-size:11px;letter-spacing:.12em;text-transform:uppercase}.enter-link span{display:block;font-size:22px;margin-top:12px;color:var(--blue)}.orbit{position:absolute;border:1px solid rgba(168,137,225,.16);border-radius:50%;width:min(75vw,800px);height:min(75vw,800px);pointer-events:none}.orbit-two{width:min(57vw,600px);height:min(57vw,600px);border-color:rgba(89,134,220,.13)}.orbit-dot{position:absolute;width:7px;height:7px;border-radius:50%;background:#b99aef;box-shadow:0 0 22px 5px rgba(185,154,239,.55)}.dot-one{top:27%;left:22%}.dot-two{bottom:24%;right:25%;background:#7198ed}.narrow{max-width:900px;margin:auto;text-align:center}.section-title{font-size:clamp(42px,6vw,76px);line-height:1.12;margin:0 0 26px}.body-copy{max-width:610px;color:#c0bbce;font-size:15px;line-height:2;margin:0}.narrow .body-copy{margin:0 auto}.signature{font-family:"Playfair Display",serif;font-style:italic;color:#b99aef;margin-top:35px}.chapter{display:grid;grid-template-columns:1fr  .85fr;gap:9vw;align-items:center;max-width:1250px;margin:auto}.chapter.reverse{grid-template-columns:.85fr 1fr}.reverse .chapter-text{order:2}.reverse .photo-frame{order:1}.photo-frame{position:relative;max-width:430px;width:100%;justify-self:center;padding:12px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(155,112,232,.12),rgba(100,141,232,.04));transform:rotate(2deg)}.photo-frame img,.gallery-card img{width:100%;height:480px;object-fit:cover;display:block;background:linear-gradient(135deg,#211a35,#111c36);color:#d9c8ff}.photo-frame.tall{transform:rotate(-2deg)}.photo-label{display:block;padding:13px 5px 4px;text-align:center;color:#bdb2d6;font-family:"Playfair Display",serif;font-style:italic;font-size:14px}.soft-note{color:#9d8dbb;font-family:"Playfair Display",serif;font-style:italic;margin-top:28px}.quote-section{text-align:center;background:linear-gradient(90deg,transparent,rgba(91,65,142,.12),transparent);padding-top:145px;padding-bottom:145px}.big-quote{max-width:850px;margin:0 auto;font:italic clamp(30px,4.5vw,55px)/1.35 "Playfair Display",serif;color:#e8defb}.chess{text-align:center}.chess-line{display:flex;justify-content:center;align-items:center;gap:18px;margin:42px 0;color:#c7bddb;font-size:12px;letter-spacing:.1em;text-transform:uppercase;flex-wrap:wrap}.chess-line b{color:#ad8ce9;font-size:24px}.centered{margin-left:auto;margin-right:auto;text-align:center}.gallery{max-width:1400px;margin:auto}.gallery-heading{display:flex;align-items:end;justify-content:space-between;gap:35px;margin-bottom:45px}.gallery-hint{max-width:260px;color:var(--muted);font-size:12px;line-height:1.8}.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.gallery-card{margin:0;padding:10px;border:1px solid var(--line);background:rgba(255,255,255,.025)}.gallery-card:nth-child(2){transform:translateY(30px)}.gallery-card img{height:350px}.gallery-card figcaption{padding:17px 7px 10px;display:grid;gap:8px}.gallery-card figcaption b{font:500 17px "Playfair Display",serif}.gallery-card figcaption span{font-size:11px;color:var(--muted);line-height:1.6}.distance,.lips{text-align:center;background:radial-gradient(ellipse at center,rgba(74,83,164,.16),transparent 60%)}.distance .section-title,.lips .section-title{font-size:clamp(42px,6vw,72px)}.finale{text-align:center;padding-top:150px;padding-bottom:150px;background:radial-gradient(ellipse at 50% 50%,rgba(107,66,165,.2),transparent 55%)}.final-star{font-size:28px;color:#b99aef}.final-name{font-size:clamp(75px,13vw,150px);margin:10px 0 20px}.final-copy{max-width:400px;margin:0 auto;color:var(--muted);font-size:14px;line-height:1.9}.love-line{font:italic 25px "Playfair Display",serif;color:#e4d5ff;margin-top:40px}footer{border-top:1px solid var(--line);padding:25px 8vw;text-align:center;color:#77718b;font-size:10px;letter-spacing:.12em;text-transform:uppercase}footer b{color:#c7b1f2;font-weight:500}footer span:last-child{color:#7198ed;margin-left:8px}.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:760px){.topbar{height:66px;padding:0 5vw}.section{padding:90px 7vw}.hero{min-height:92vh;padding-top:130px}.hero-title{font-size:clamp(54px,14vw,90px)}.chapter,.chapter.reverse{grid-template-columns:1fr;gap:45px}.reverse .chapter-text,.reverse .photo-frame{order:initial}.chapter-text{text-align:center}.chapter-text .body-copy{margin:auto}.photo-frame{max-width:390px}.photo-frame img{height:390px}.gallery-heading{display:block}.gallery-hint{margin-top:20px}.photo-grid{grid-template-columns:1fr;gap:22px}.gallery-card:nth-child(2){transform:none}.gallery-card img{height:430px}.section-title{font-size:clamp(39px,11vw,62px)}.chess-line{gap:11px}.big-quote{font-size:34px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{transition:none}}
+
+
+/* Surprise entrance and opening poem */
+body.locked{overflow:hidden}
+.welcome-screen{position:fixed;inset:0;z-index:30;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px 7vw;background:radial-gradient(ellipse at 50% 45%,rgba(91,62,150,.28),transparent 48%),linear-gradient(145deg,#080710,#0c1020 65%,#090812);transition:opacity .9s ease,visibility .9s ease}
+.welcome-screen.dismissed{opacity:0;visibility:hidden;pointer-events:none}
+.welcome-stars{color:#b99aef;letter-spacing:.35em;font-size:20px;margin-bottom:38px;animation:twinkle 3s ease-in-out infinite}
+.welcome-title{font:500 clamp(58px,10vw,112px)/1.05 "Playfair Display",serif;letter-spacing:-.045em;margin:0}
+.welcome-title em{color:#b99aef;font-weight:500}
+.welcome-copy{color:var(--muted);font-size:14px;line-height:1.8;margin:22px 0 34px}
+.enter-button{border:1px solid rgba(185,154,239,.55);border-radius:999px;padding:15px 24px;background:rgba(155,112,232,.12);color:var(--white);font:500 11px "DM Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:background .3s,transform .3s}
+.enter-button:hover{background:rgba(155,112,232,.25);transform:translateY(-2px)}
+.enter-button span{color:#b99aef;margin-left:9px}
+.welcome-footnote{position:absolute;bottom:28px;color:#77718b;font-size:9px;letter-spacing:.16em;text-transform:uppercase}
+.opening-poem{max-width:560px;margin:10px auto 26px;color:#c9c2d8;font:italic clamp(16px,2vw,20px)/1.9 "Playfair Display",serif}
+.opening-poem p{margin:0 0 13px}
+.opening-poem .poem-name{margin-top:25px;color:#eee5ff;font-size:clamp(23px,3vw,30px)}
+.opening-poem .poem-name span{display:block;color:#b99aef;font-size:.72em;margin-top:3px}
+@keyframes twinkle{0%,100%{opacity:.55;transform:scale(.96)}50%{opacity:1;transform:scale(1.05)}}
+@media(max-width:760px){.opening-poem{font-size:16px;line-height:1.75;margin:8px auto 20px}.opening-poem p{margin-bottom:10px}.welcome-title{font-size:clamp(54px,14vw,86px)}}
+@media(prefers-reduced-motion:reduce){.welcome-screen,.welcome-stars,.enter-button{transition:none;animation:none}}
+
+
+/* The boy behind the stories */
+.stories { position: relative; overflow: hidden; }
+.story-cards {
+  width: min(1080px, 88vw); margin: 54px auto 0;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
+}
+.story-card {
+  position: relative; padding: 34px 28px 30px; min-height: 330px;
+  border: 1px solid rgba(190,160,255,.2); border-radius: 18px;
+  background: linear-gradient(145deg, rgba(86,55,137,.18), rgba(18,17,35,.72));
+  box-shadow: 0 18px 60px rgba(0,0,0,.16);
+}
+.story-number {
+  display: inline-block; margin-bottom: 34px; color: #bda4ff;
+  font-family: "Playfair Display", serif; font-size: 1.1rem;
+}
+.story-card h3 {
+  margin: 12px 0 16px; color: #f6f0ff;
+  font: 500 clamp(1.45rem, 2.3vw, 2rem)/1.2 "Playfair Display", serif;
+}
+.story-card h3 em { color: #c4a8ff; }
+.story-card p:not(.eyebrow) { color: rgba(239,232,250,.72); line-height: 1.8; font-size: .94rem; }
+.story-card .story-whisper { margin-top: 18px; color: #d6c2ff !important; font-style: italic; }
+.story-ending {
+  max-width: 720px; margin: 42px auto 0; text-align: center;
+  color: #d8c9f6; font: italic 1.35rem/1.7 "Playfair Display", serif;
+}
+@media (max-width: 760px) {
+  .story-cards { grid-template-columns: 1fr; width: min(520px, 88vw); gap: 14px; }
+  .story-card { min-height: auto; padding: 28px 24px; }
+  .story-number { margin-bottom: 22px; }
+}
